@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="250" viewBox="0 0 440 250">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#16213e;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#6c3ce0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="440" height="250" fill="url(#bg)" rx="8"/>
+
+  <!-- Accent line top -->
+  <rect x="0" y="0" width="440" height="4" fill="url(#accent)" rx="2"/>
+
+  <!-- Navbar icon -->
+  <g transform="translate(30, 40)">
+    <!-- Browser frame -->
+    <rect x="0" y="0" width="140" height="95" rx="6" fill="none" stroke="#8b5cf6" stroke-width="2.5"/>
+    <!-- Title bar -->
+    <rect x="0" y="0" width="140" height="20" rx="6" fill="#8b5cf6" opacity="0.2"/>
+    <rect x="0" y="14" width="140" height="6" fill="#8b5cf6" opacity="0.2"/>
+    <!-- Window dots -->
+    <circle cx="14" cy="10" r="3" fill="#ef4444" opacity="0.7"/>
+    <circle cx="26" cy="10" r="3" fill="#eab308" opacity="0.7"/>
+    <circle cx="38" cy="10" r="3" fill="#22c55e" opacity="0.7"/>
+
+    <!-- Navbar bar -->
+    <rect x="6" y="26" width="128" height="14" rx="3" fill="#8b5cf6" opacity="0.15"/>
+
+    <!-- Navbar menu items (hamburger lines) -->
+    <rect x="12" y="30" width="22" height="2.5" rx="1" fill="#8b5cf6" opacity="0.8"/>
+    <rect x="12" y="34" width="16" height="2.5" rx="1" fill="#8b5cf6" opacity="0.6"/>
+
+    <!-- Nav links -->
+    <rect x="42" y="31" width="18" height="3" rx="1.5" fill="#a78bfa" opacity="0.7"/>
+    <rect x="64" y="31" width="22" height="3" rx="1.5" fill="#a78bfa" opacity="0.5"/>
+    <rect x="90" y="31" width="18" height="3" rx="1.5" fill="#a78bfa" opacity="0.5"/>
+    <rect x="112" y="31" width="16" height="3" rx="1.5" fill="#a78bfa" opacity="0.5"/>
+
+    <!-- Dropdown menu -->
+    <rect x="42" y="42" width="50" height="42" rx="3" fill="#1e1e3a" stroke="#8b5cf6" stroke-width="1" opacity="0.9"/>
+    <rect x="48" y="48" width="36" height="3" rx="1.5" fill="#6c3ce0" opacity="0.6"/>
+    <rect x="48" y="55" width="30" height="3" rx="1.5" fill="#4a5568"/>
+    <rect x="48" y="62" width="38" height="3" rx="1.5" fill="#4a5568"/>
+    <rect x="48" y="69" width="26" height="3" rx="1.5" fill="#4a5568"/>
+    <rect x="48" y="76" width="32" height="3" rx="1.5" fill="#4a5568"/>
+  </g>
+
+  <!-- Module title -->
+  <text x="240" y="58" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="white" text-anchor="start">Menu</text>
+  <text x="240" y="90" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="white" text-anchor="start">Manager</text>
+
+  <!-- Subtitle -->
+  <text x="240" y="117" font-family="Arial, sans-serif" font-size="13" fill="#94a3b8" text-anchor="start">WHMCS Addon Module</text>
+
+  <!-- Divider -->
+  <rect x="240" y="130" width="60" height="2" fill="#6c3ce0" rx="1"/>
+
+  <!-- Description -->
+  <text x="240" y="154" font-family="Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="start">Drag-and-drop navbar editor</text>
+  <text x="240" y="170" font-family="Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="start">with styles, mega menus &amp; presets</text>
+
+  <!-- PUQ Cloud branding -->
+  <g transform="translate(30, 210)">
+    <text x="0" y="15" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#6c3ce0">PUQ</text>
+    <text x="55" y="15" font-family="Arial, sans-serif" font-size="12" fill="#64748b">cloud</text>
+  </g>
+
+  <!-- Version badge -->
+  <g transform="translate(370, 218)">
+    <rect x="0" y="0" width="45" height="20" rx="4" fill="#6c3ce0" opacity="0.2" stroke="#6c3ce0" stroke-width="1"/>
+    <text x="22" y="14" font-family="Arial, sans-serif" font-size="11" fill="#a78bfa" text-anchor="middle">v1.0</text>
+  </g>
+</svg>
